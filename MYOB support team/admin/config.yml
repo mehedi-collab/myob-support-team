@@ -1,0 +1,41 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Uploaded images will go here
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "team"
+    label: "Team Members"
+    files:
+      - file: "data/team.json"
+        label: "Team Member List"
+        name: "team"
+
+        format: "json"
+
+        fields:
+          - label: "Members"
+            name: "members"
+            widget: "list"
+
+            fields:
+              - label: "Full Name"
+                name: "name"
+                widget: "string"
+
+              - label: "Role / Position"
+                name: "role"
+                widget: "string"
+
+              - label: "Profile Photo"
+                name: "photo"
+                widget: "image"
+                required: false
+
+              - label: "Short Bio"
+                name: "bio"
+                widget: "text"
+                required: false

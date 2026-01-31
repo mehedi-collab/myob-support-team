@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Remote MYOB Support | Your Offshore Accounting Team</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Company Logo" class="logo" />
+        <div>
+          <div class="brand-name">Your Company Name</div>
+          <div class="brand-tag">Remote MYOB & Accounting Support</div>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#team">Team</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Reliable offshore support for MYOB bookkeeping, payroll & reporting.</h1>
+        <p class="lead">
+          We help bookkeeping and accounting firms in Australia & New Zealand handle client workload remotely—
+          fast, accurate, and confidential.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Request a Free Intro Call</a>
+          <a class="btn ghost" href="#services">See Services</a>
+        </div>
+
+        <div class="trust">
+          <div class="chip">MYOB Support</div>
+          <div class="chip">Payroll Assistance</div>
+          <div class="chip">Reconciliation</div>
+          <div class="chip">Reporting</div>
+          <div class="chip">Automation</div>
+        </div>
+      </div>
+
+      <div class="card hero-card">
+        <h3>What we can handle</h3>
+        <ul class="list">
+          <li>MYOB setup & troubleshooting</li>
+          <li>Bank reconciliation & cleanup</li>
+          <li>Payroll processing support</li>
+          <li>Monthly reports & dashboards</li>
+          <li>Data entry + process automation</li>
+        </ul>
+        <p class="small">
+          Start small with a trial task—scale later.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Services</h2>
+      <p class="muted">Flexible hourly or monthly support depending on your workload.</p>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>MYOB Bookkeeping</h3>
+          <p>Data entry, reconciliation, ledger cleanup, AR/AP assistance, month-end support.</p>
+        </div>
+        <div class="card">
+          <h3>Payroll Support</h3>
+          <p>Payroll processing help, pay runs, basic compliance checks, pay slip assistance.</p>
+        </div>
+        <div class="card">
+          <h3>Reporting & Automation</h3>
+          <p>Custom reports, operational dashboards, workflow automation & integrations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section id="why" class="section alt">
+    <div class="container">
+      <h2>Why work with us</h2>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>Offshore partner model</h3>
+          <p>You keep client relationships—we provide back-office support under your workflow.</p>
+        </div>
+        <div class="card">
+          <h3>Confidential & consistent</h3>
+          <p>NDA-ready, clear documentation, fast response and reliable delivery standards.</p>
+        </div>
+        <div class="card">
+          <h3>AU/NZ-friendly communication</h3>
+          <p>We can overlap working hours and provide regular updates.</p>
+        </div>
+        <div class="card">
+          <h3>Start small, scale fast</h3>
+          <p>Trial tasks first. Move to monthly retainer when you’re confident.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team (Loads from data/team.json) -->
+  <section id="team" class="section">
+    <div class="container">
+      <div class="row">
+        <div>
+          <h2>Our Team</h2>
+          <p class="muted">Team profiles are managed from the admin panel.</p>
+        </div>
+        <a class="btn ghost" href="/admin/" target="_blank" rel="noopener">Open Admin</a>
+      </div>
+
+      <div id="teamGrid" class="team-grid">
+        <!-- JS injects cards here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="muted">Send us a message and we’ll respond quickly.</p>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>WhatsApp</h3>
+          <p><a href="#" class="link">+880XXXXXXXXXX</a></p>
+
+          <h3>Email</h3>
+          <p><a href="mailto:hello@yourcompany.com" class="link">hello@yourcompany.com</a></p>
+
+          <h3>Location</h3>
+          <p>Bangladesh (Remote support for AU/NZ)</p>
+        </div>
+
+        <form class="card" method="post" action="#">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="Your email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" placeholder="Tell us what you need help with..." rows="6" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+          <p class="small muted">Note: For live form handling, we’ll enable Netlify Forms later.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot">
+      <p>© <span id="year"></span> Your Company Name. All rights reserved.</p>
+      <p class="small muted">MYOB is a trademark of its respective owner (used for service description only).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
